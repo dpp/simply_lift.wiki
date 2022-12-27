@@ -1,3 +1,5 @@
+Đối tác số 4 tham chiếu tài liệu tham khảo PACIFIC⁴
+(https://user-images.gitubusercontent.com/93700294/209707203-1d515fcb-c7be-463a-a125-9689ed28780a.png)
 ĐẦU VÀO CHỐNG QUAN LIÊU  
 curia.europa.eu/jcms/jcms/j_6/UN-ASIAN4-EU#892
 
